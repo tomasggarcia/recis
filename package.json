@@ -1,0 +1,14 @@
+{
+  "name": "recis",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "pnpm -F frontend dev",
+    "build": "pnpm -F frontend build",
+    "preview": "pnpm -F frontend preview"
+  },
+  "packageManager": "pnpm@9.12.0",
+  "engines": {
+    "node": ">=20"
+  }
+}
